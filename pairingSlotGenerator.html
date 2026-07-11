@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<script src="pairingSlotScripts.js"></script>
+<link rel="stylesheet" href="pairingSlotCSS.css"></style>
+
+<html>
+<body>
+<h3>Queued's Makeshift Mysterious Seed Decider!</h3>
+
+<p>Select paired fruitie traits! Buttons can be clicked to show or hide trait categories. The left checkboxes correlate to "parent" 1, and the right ones correlate to "parent" 2.</p>
+
+
+<div id="table">
+<div id="flavorButton"><button onclick="hideFlavor()">Flavor Traits</button></div>
+<div id="flavor">
+<table>
+  <tr>
+  <td>Tree Fruit Flavor</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Citrus Fruit Flavor</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Berry Fruit Flavor</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Melon Fruit Flavor</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Mixed Flavor</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Exotic Fruit Flavor</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Honey Flavor</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Nuts and Spices Flavor</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Poisonous Fruit Flavor</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Vegetable Flavor</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+</table>
+</div>
+</div>
+
+<div id="table">
+<div id="eyesButton"><button onclick="hideEyes()">Eye Traits</button></div>
+<div id="eyes">
+<table>
+  <tr>
+  <td>Matching Eye Color</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Closed Eyes</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+    <tr>
+  <td>Colored Sclera</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Non-Matching Eye Color</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <td>Heterochromia</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Shaped Eyes</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jam Eyes</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Blank Eyes</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Swirled Eyes</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Candy Eyelashes</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+</table>
+</div>
+</div>
+
+<div id="table">
+<div id="hairButton"><button onclick="hideHair()">Hair Traits</button></div>
+<div id="hair">
+<table>
+  <tr>
+  <td>Fur Hair</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>No Hair</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Long Fur Hair</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Plant Hair</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jam Hair</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Cream Hair</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Dessert Hair</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+</table>
+</div>
+</div>
+
+<div id="table">
+<div id="earsButton"><button onclick="hideEars()">Ear Traits</button></div>
+<div id="ears">
+<table>
+<tr>
+  <td>Cat Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Fur Ear Tufts</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Curled Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Folded Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Inner Ear Fur</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Mismatched Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Plant Ear Tufts</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Tall Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Floppy Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jam Ear Tufts</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Round Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Runny Inner Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Tall Folded Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Fruit Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jam Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Multiple Sets of Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Rabbit Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Fin Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Plant Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Wing Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Cream Ear Tufts</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Cream Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Candy Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Cream Inner Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Dessert Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Sauce Ear Tufts</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Paw Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Long Paw Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+</table>
+</div>
+</div>
+
+<div id="table">
+<div id="jamButton"><button onclick="hideJam()">Jar/Jam Traits</button></div>
+<div id="jam">
+<table>
+  <tr>
+  <td>Jar Belly</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jar Chest</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jar Back</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jar Mittens</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Multiple Jar Placements</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Objects in Jam</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jar Bracelets</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jar Collar</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jar Pants</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jar Sweater</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Shaped Jar</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Simple Jam Pattern</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Broken Jar</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Complex Jam Pattern</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jar Body</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jar Head</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>All Jar</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jar Cheeks</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jar Ears</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Organs in Jam</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Milk</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Crystallized Jam</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Fermented Jam</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Half-Empty Jar</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jarless</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+</table>
+</div>
+</div>
+
+<div id="table">
+<div id="pawsButton"><button onclick="hidePaws()">Paw Traits</button></div>
+<div id="paws">
+<table>
+  <tr>
+  <td>Standard Paw Pads</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Shaped Paw Pads</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Fruit Paw Pads</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Runny Paw Pads</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>No Paw Pads</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Candy Claws</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Candy Paw Pads</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Dessert Paw Pads</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Jelly Claws</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+</table>
+</div>
+</div>
+
+<div id="table">
+<div id="tailButton"><button onclick="hideTails()">Tail Traits</button></div>
+<div id="tails">
+<table>
+  <tr>
+  <td>Sliced Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Whole Fruit Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Bitten Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Chain Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Jam-Dipped Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Skewer Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Tableware Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>2 Tails</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Basket Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Carved Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Long Jam Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Sauce-Dipped Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>String Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>3-4 Tails</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Curled Jam Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Fruit Peel Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Jar Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Plant Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Short Jam Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>5+ Tails</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>No Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Shaped Jam Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Baked Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Cream Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Frozen Treat Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Candy Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+  <tr>
+  <td>Jelly Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Gummy Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Shaped Cream Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Fruit Leather Tail</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+</table>
+</div>
+</div>
+
+<div id="table">
+<div id="miscButton"><button onclick="hideMisc()">Misc Traits</button></div>
+<div id="misc">
+<table>
+  <tr>
+  <td>Overbite</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Plant Growth</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Small Companions</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Toppings</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Fruit Horns</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Fruit Spikes</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Hairless</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Particles</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Saber Teeth</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Underbite</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>BSBT</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Exposed Jam Flesh</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Fruit Peel Wings</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Insect Parts</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Jam Wings</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Jelly Halo</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Jelly Horns</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Large Companions</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Mane</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Avian/Reptilian Parts</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Bioluminescence</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Color Changing</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Cyclops</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Disconnected Limbs</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Exposed Fruit Flesh</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Fruit Companions</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Fruit Head</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Long Body</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Misc. Wings</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Body Mutation</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Extra Limbs</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Missing Face</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Multi-Form</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Shapeshifting</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Symbiotic Companions</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Candy Fangs</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Cream Spikes</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Dessert Mane</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Cream Horns</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Candy Spikes</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Dessert Horns</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Candy Horns</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Cream Wisps</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Artificial Parts</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Head Replacement</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr><tr>
+  <td>Jam Mouth</td>
+  <td><input type="checkbox" onInput=""><br></td>
+  <td><input type="checkbox" onInput=""><br></td>
+  </tr>
+</table>
+</div>
+</div>
+
+<button onclick="update()">Generate!</button>
+<br> 
+</body>
+</html>
